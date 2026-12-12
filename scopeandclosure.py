@@ -14,10 +14,11 @@ y = 10
 def my_function2():
     print(y)
 
-my_function2()  # Output: 10
+my_function2()  
 
 # Nonlocal scope
 def outer():
+    
     z = 20
 
     def inner():
