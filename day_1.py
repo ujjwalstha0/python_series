@@ -4,3 +4,7 @@ def chai(n):
     print(n)
 
 chai("lemon tea")
+
+def location(n):
+    print(n)
+
