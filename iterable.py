@@ -39,3 +39,4 @@ range1=range(1,10)
 ra=iter(range1)
 print(ra.__next__()) #it will print 1
 print(next(ra))
+
